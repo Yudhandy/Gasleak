@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "442998369825",
+    "firebase_url": "https://gasleak-d6d77-default-rtdb.firebaseio.com",
+    "project_id": "gasleak-d6d77",
+    "storage_bucket": "gasleak-d6d77.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:442998369825:android:2f1a9144c2688e821f3d60",
+        "android_client_info": {
+          "package_name": "com.example.gasleak"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAMBlI-RHqRb1iElPgLGXvSyk5sYILJE-A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
