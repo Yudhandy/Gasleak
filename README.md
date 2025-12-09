@@ -1,7 +1,3 @@
-<!-- Banner Project -->
-<p align="center">
-  <img src="assets/images/banner.png" alt="GasLeak App Banner" width="75%">
-</p>
 
 <h1 align="center">🔶 GasLeak — Smart LPG Leak Detection App</h1>
 
